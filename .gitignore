@@ -1,0 +1,6 @@
+# Zip archives (original VS Code publish artifacts)
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
